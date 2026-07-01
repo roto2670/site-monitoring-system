@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+**/node_modules/
+
+# build artifacts
+dist/
+**/dist/
+
+# env & secrets
+.env
+.env.*
+*.local
+
+# logs
+npm-debug.log*
+yarn-error.log*
+
+# editor / OS
+.DS_Store
+.idea/
+.vscode/

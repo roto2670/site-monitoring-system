@@ -1,0 +1,36 @@
+# Secrets / config
+.env
+*.env
+
+# SSL private keys & certs — never commit
+*.key
+*.pem
+*.crt
+*.csr
+*.srl
+ssl/
+
+# Native cast binaries (excluded from portfolio edition)
+*.exe
+*.dll
+*.pdb
+*.msi
+
+# 단, external_tool 번들 서드파티 설치파일은 배포 편의를 위해 예외로 포함
+!external_tool/
+!external_tool/*
+
+# Runtime artifacts
+dist/
+*.log
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor
+.vscode/
+.idea/

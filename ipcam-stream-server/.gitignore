@@ -1,0 +1,19 @@
+# 환경 변수 / 시크릿
+.env
+*.env
+*.key
+*.pem
+*.crt
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# HLS 산출물 / 로그
+*.m3u8
+*.ts
+*.log
+hls/
+hls_output/
